@@ -1,0 +1,16 @@
+{
+  "name": "oxlint-parserservices-repro",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint:eslint": "eslint --config eslint.config.mjs fixture.ts",
+    "lint:oxlint": "oxlint --config .oxlintrc.json fixture.ts",
+    "repro": "npm run lint:eslint; echo '---'; npm run lint:oxlint"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "typescript": "^5.7.0",
+    "typescript-eslint": "^8.0.0"
+  }
+}
